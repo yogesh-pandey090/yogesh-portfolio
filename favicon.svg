@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0b0d11" stroke="#f59e0b" stroke-width="2" stroke-opacity="0.4"/>
+  <text x="32" y="42" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="26" font-weight="800" fill="#f59e0b" text-anchor="middle" letter-spacing="-1">YR</text>
+  <circle cx="50" cy="18" r="4" fill="#10b981" />
+</svg>
